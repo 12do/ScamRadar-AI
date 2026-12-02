@@ -1,0 +1,131 @@
+{
+  "version": "4.1.0-lora",
+  "generated_at": "2026-11-26 04:44:56",
+  "best_epoch": 4,
+  "train_rows": 6181,
+  "operating_threshold": 0.4,
+  "test_vi_internal": {
+    "threshold": 0.4,
+    "fpr_at_threshold": 0.021739130434782608,
+    "macro_f1": 0.955430777329356,
+    "scam_f1": 0.935251798561151,
+    "scam_precision": 0.9420289855072463,
+    "scam_recall": 0.9285714285714286,
+    "pr_auc": 0.9873877619501108,
+    "roc_auc": 0.9942546583850931,
+    "brier": 0.02447753585851688,
+    "ece": 0.019032369654742424,
+    "recall_at_1pct_fpr": 0.8571428571428571,
+    "recall_at_2pct_fpr": 0.9285714285714286,
+    "recall_at_5pct_fpr": 0.9714285714285714
+  },
+  "test_vi_realistic": {
+    "threshold": 0.4,
+    "fpr_at_threshold": 0.021739130434782608,
+    "macro_f1": 0.955430777329356,
+    "scam_f1": 0.935251798561151,
+    "scam_precision": 0.9420289855072463,
+    "scam_recall": 0.9285714285714286,
+    "pr_auc": 0.9896380046711077,
+    "roc_auc": 0.9954192546583851,
+    "brier": 0.025707624247047933,
+    "ece": 0.01988208206601209,
+    "recall_at_1pct_fpr": 0.9,
+    "recall_at_2pct_fpr": 0.9285714285714286,
+    "recall_at_5pct_fpr": 0.9714285714285714
+  },
+  "test_vi_no_diacritics": {
+    "threshold": 0.4,
+    "fpr_at_threshold": 0.02717391304347826,
+    "macro_f1": 0.9609020241668591,
+    "scam_f1": 0.9436619718309859,
+    "scam_precision": 0.9305555555555556,
+    "scam_recall": 0.9571428571428572,
+    "pr_auc": 0.9889324853042613,
+    "roc_auc": 0.9949534161490683,
+    "brier": 0.02286008118317017,
+    "ece": 0.01780548660162856,
+    "recall_at_1pct_fpr": 0.8857142857142857,
+    "recall_at_2pct_fpr": 0.9428571428571428,
+    "recall_at_5pct_fpr": 0.9714285714285714
+  },
+  "smoke_tests": [
+    {
+      "Case": "LEGIT-OTP",
+      "True": 0,
+      "Risk_%": 0.21,
+      "Band": "low_risk",
+      "Pass": true
+    },
+    {
+      "Case": "LEGIT-Police",
+      "True": 0,
+      "Risk_%": 1.1,
+      "Band": "low_risk",
+      "Pass": true
+    },
+    {
+      "Case": "LEGIT-Ship",
+      "True": 0,
+      "Risk_%": 78.6,
+      "Band": "high_risk",
+      "Pass": false
+    },
+    {
+      "Case": "SCAM-BankURL",
+      "True": 1,
+      "Risk_%": 99.62,
+      "Band": "high_risk",
+      "Pass": true
+    },
+    {
+      "Case": "SCAM-Prize",
+      "True": 1,
+      "Risk_%": 99.57,
+      "Band": "high_risk",
+      "Pass": true
+    },
+    {
+      "Case": "SCAM-Police1",
+      "True": 1,
+      "Risk_%": 98.51,
+      "Band": "high_risk",
+      "Pass": true
+    },
+    {
+      "Case": "SCAM-Police2",
+      "True": 1,
+      "Risk_%": 99.04,
+      "Band": "high_risk",
+      "Pass": true
+    },
+    {
+      "Case": "SCAM-CTV",
+      "True": 1,
+      "Risk_%": 98.74,
+      "Band": "high_risk",
+      "Pass": true
+    },
+    {
+      "Case": "SCAM-Shipper",
+      "True": 1,
+      "Risk_%": 84.19,
+      "Band": "high_risk",
+      "Pass": true
+    },
+    {
+      "Case": "SCAM-Relat",
+      "True": 1,
+      "Risk_%": 97.92,
+      "Band": "high_risk",
+      "Pass": true
+    }
+  ],
+  "ood_duy_v7": null,
+  "promotion_gate": {
+    "internal": true,
+    "smoke": false,
+    "ood": false,
+    "promote": false
+  }
+}
