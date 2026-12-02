@@ -1,0 +1,41 @@
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Secrets & environment variables (NEVER commit API keys or HMAC keys)
+.env
+.env.*
+!.env.example
+
+# Raw datasets (keep only EDA_REPORT.md and MANIFEST.md for reproducibility & license compliance)
+data_raw/*
+!data_raw/EDA_REPORT.md
+!data_raw/MANIFEST.md
+
+# Exclude files derived from license:null dataset (hoangvt2501/data_scam)
+data_processed/text/train_aux_vi_hoangvt.csv
+data_processed/text/train_combined_ready.csv
+ml/artifacts/risk_model_bundle_v3.joblib
+
+# Exclude empty-output duplicate notebooks (replaced by executed Kaggle notebooks V1-V4.1)
+ml/kaggle_train_bge_m3_risk.ipynb
+ml/kaggle_train_lora_v4_1.ipynb
+
+# Local caches & temporary outputs
+cache/
+*.tmp
+*.log
